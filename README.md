@@ -21,7 +21,7 @@ Windows 11 için C# ve Windows Forms ile geliştirilmiş bir mikrofon susturma u
 
 İlk sürüm notuna göre uygulama çalıştırıldıktan sonra sonraki yeniden başlatmalarda otomatik açılır.
 
-Kaynak kodu ve İngilizce açıklama: [Source Code Updated](./Source%20Code%20Updated/).
+Kaynak kodu: [Source Code Updated](./Windows-Microphone-Mute-Source/). İngilizce açıklama: [English](#english).
 
 ## English
 
