@@ -1,4 +1,4 @@
-#<img width="358" height="42" alt="microphone-demo" src="https://github.com/user-attachments/assets/45cc6dd0-bd8c-4bf0-95c2-6504ed1e09ab" />
+<img width="358" height="42" alt="microphone-demo" src="https://github.com/user-attachments/assets/45cc6dd0-bd8c-4bf0-95c2-6504ed1e09ab" />
 
 
 # Windows-Microphone-Mute
