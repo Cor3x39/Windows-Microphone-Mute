@@ -1,3 +1,6 @@
+#<img width="358" height="42" alt="microphone-demo" src="https://github.com/user-attachments/assets/45cc6dd0-bd8c-4bf0-95c2-6504ed1e09ab" />
+
+
 # Windows-Microphone-Mute
 
 Windows 11 için C# ve Windows Forms ile geliştirilmiş bir mikrofon susturma uygulamasıdır. Windows Core Audio üzerinden etkin ses girişlerini kontrol eder; mikrofon sesini kaydetmez.
